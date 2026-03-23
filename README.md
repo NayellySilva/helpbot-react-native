@@ -1,7 +1,17 @@
-# Welcome to your Expo app 👋
+# HelpBot - Chatbot com IA
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido em React Native com integração de inteligência artificial.
 
+## Funcionalidades
+- Chat em tempo real
+- Integração com API de linguagem natural
+- Suporte ao usuário
+
+## Tecnologias
+- React Native
+- Expo
+- OpenRouter API
+- 
 ## Get started
 
 1. Install dependencies
